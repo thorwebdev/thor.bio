@@ -1,0 +1,10 @@
+.git
+.gitignore
+.env
+.vscode
+_fresh
+Dockerfile
+.dockerignore
+README.md
+main_test.ts
+utils/screenshot.ts
