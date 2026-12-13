@@ -1,4 +1,4 @@
-import { Head } from "$fresh/runtime.ts";
+import { asset, Head } from "$fresh/runtime.ts";
 import { Handlers, PageProps } from "$fresh/server.ts";
 import { frontMatter, gfm } from "../../utils/markdown.ts";
 
@@ -63,7 +63,7 @@ export default function DocsPage(props: PageProps<Data>) {
     <>
       <Head>
         <title>{title ?? "Not Found"} | Thor's Blog</title>
-        <link rel="stylesheet" href={`/gfm.css?build=${__FRSH_BUILD_ID}`} />
+        <link rel="stylesheet" href={asset("/gfm.css")} />
         {<meta property="og:title" content={title} />}
         {description && (
           <meta name="description" content={description as string} />
