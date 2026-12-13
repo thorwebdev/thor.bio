@@ -10,11 +10,11 @@ export default function Footer({ children }: Props) {
     {
       title: 'Find me online',
       children: [
-        { name: 'Twitter', href: 'https://twitter.com/thorwebdev' },
-        { name: 'BlueSky', href: 'https://bsky.app/profile/thorweb.dev' },
-        { name: 'GitHub', href: 'https://github.com/thorwebdev' },
+        { name: 'X', href: 'https://x.com/thorwebdev' },
         { name: 'LinkedIn', href: 'https://www.linkedin.com/in/thorwebdev/' },
         { name: 'Instagram', href: 'https://www.instagram.com/thorwebdev/' },
+        { name: 'Threads', href: 'https://www.threads.com/@thorwebdev' },
+        { name: 'GitHub', href: 'https://github.com/thorwebdev' },
       ],
     },
     {

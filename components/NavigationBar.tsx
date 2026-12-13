@@ -1,8 +1,8 @@
-import BrandGithub from 'https://deno.land/x/tabler_icons_tsx@0.0.7/tsx/brand-github.tsx';
-import BrandTwitter from 'https://deno.land/x/tabler_icons_tsx@0.0.7/tsx/brand-twitter.tsx';
-import BrandBluesky from 'https://deno.land/x/tabler_icons_tsx@0.0.7/tsx/brand-bluesky.tsx';
+import BrandX from 'https://deno.land/x/tabler_icons_tsx@0.0.7/tsx/brand-x.tsx';
 import BrandLinkedin from 'https://deno.land/x/tabler_icons_tsx@0.0.7/tsx/brand-linkedin.tsx';
 import BrandInstagram from 'https://deno.land/x/tabler_icons_tsx@0.0.7/tsx/brand-instagram.tsx';
+import BrandThreads from 'https://deno.land/x/tabler_icons_tsx@0.0.7/tsx/brand-threads.tsx';
+import BrandGithub from 'https://deno.land/x/tabler_icons_tsx@0.0.7/tsx/brand-github.tsx';
 
 export default function NavigationBar(props: {
   active: string;
@@ -39,26 +39,10 @@ export default function NavigationBar(props: {
 
         <li class="flex items-center">
           <a
-            href="https://twitter.com/thorwebdev"
+            href="https://x.com/thorwebdev"
             class="hover:text-thor-neon inline-block"
           >
-            <BrandTwitter />
-          </a>
-        </li>
-        <li class="flex items-center">
-          <a
-            href="https://bsky.app/profile/thorweb.dev"
-            class="hover:text-thor-neon inline-block"
-          >
-            <BrandBluesky />
-          </a>
-        </li>
-        <li class="flex items-center">
-          <a
-            href="https://github.com/thorwebdev"
-            class="hover:text-thor-neon inline-block"
-          >
-            <BrandGithub />
+            <BrandX />
           </a>
         </li>
         <li class="flex items-center">
@@ -75,6 +59,22 @@ export default function NavigationBar(props: {
             class="hover:text-thor-neon inline-block"
           >
             <BrandInstagram />
+          </a>
+        </li>
+        <li class="flex items-center">
+          <a
+            href="https://www.threads.com/@thorwebdev"
+            class="hover:text-thor-neon inline-block"
+          >
+            <BrandThreads />
+          </a>
+        </li>
+        <li class="flex items-center">
+          <a
+            href="https://github.com/thorwebdev"
+            class="hover:text-thor-neon inline-block"
+          >
+            <BrandGithub />
           </a>
         </li>
       </ul>
