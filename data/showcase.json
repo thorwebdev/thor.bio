@@ -1,5 +1,100 @@
 [
   {
+    "title": "Make fast multimodal decisions with the Gemini Decisions API",
+    "link": "https://www.youtube.com/watch?v=E02Hngge0zI",
+    "image": "https://img.youtube.com/vi/E02Hngge0zI/hqdefault.jpg"
+  },
+  {
+    "title": "Gemini Transcribe Live 1 & Gemini Transcribe 1",
+    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+    "github": "google-gemini/gemini-skills",
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg"
+  },
+  {
+    "title": "Gemini 4 Live & Gemini 4 Live Translate",
+    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+    "github": "google-gemini/gemini-live-api-examples",
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A__S2ST_Bundle__blog_header__light__static_.width-1300.png"
+  },
+  {
+    "title": "Design and replicate voices with Gemini 3.8 Flash TTS",
+    "link": "https://www.youtube.com/watch?v=SOF3_evPje8",
+    "image": "https://img.youtube.com/vi/SOF3_evPje8/hqdefault.jpg"
+  },
+  {
+    "title": "What's new in the Gemini Live API",
+    "link": "https://www.youtube.com/watch?v=3CyW24Pkz4o",
+    "github": "google-gemini/gemini-live-api-examples",
+    "image": "https://img.youtube.com/vi/3CyW24Pkz4o/hqdefault.jpg"
+  },
+  {
+    "title": "How to build with Gemini 3.5 Transcribe",
+    "link": "https://www.youtube.com/watch?v=PWPsZssgfDo",
+    "image": "https://img.youtube.com/vi/PWPsZssgfDo/hqdefault.jpg"
+  },
+  {
+    "title": "Build a live translation broadcast app with the Gemini Live API and LiveKit",
+    "link": "https://www.youtube.com/watch?v=kN_iMEAi1dw",
+    "github": "google-gemini/gemini-live-translate-livekit",
+    "image": "https://img.youtube.com/vi/kN_iMEAi1dw/hqdefault.jpg"
+  },
+  {
+    "title": "Get started with the Interactions API",
+    "link": "https://www.youtube.com/watch?v=iOK1-b_9Dlg",
+    "github": "google-gemini/gemini-skills",
+    "image": "https://img.youtube.com/vi/iOK1-b_9Dlg/hqdefault.jpg"
+  },
+  {
+    "title": "Introducing Gemini 3.5 Live Translate",
+    "link": "https://www.youtube.com/watch?v=TNwKs39uSVk",
+    "image": "https://img.youtube.com/vi/TNwKs39uSVk/hqdefault.jpg"
+  },
+  {
+    "title": "Vibe code conversational agents in AI Studio",
+    "link": "https://www.youtube.com/watch?v=KiJcZlqJKuE",
+    "image": "https://img.youtube.com/vi/KiJcZlqJKuE/hqdefault.jpg"
+  },
+  {
+    "title": "Build agents with Gemini API",
+    "link": "https://www.youtube.com/watch?v=OdrOmc_RX8A",
+    "image": "https://img.youtube.com/vi/OdrOmc_RX8A/hqdefault.jpg"
+  },
+  {
+    "title": "Add Telephony to a Gemini Live Agent",
+    "link": "https://www.youtube.com/watch?v=FCb4LSzPVmo",
+    "image": "https://img.youtube.com/vi/FCb4LSzPVmo/hqdefault.jpg"
+  },
+  {
+    "title": "Deep Research Max: A step change for autonomous research agents",
+    "link": "https://www.youtube.com/watch?v=CfYx8FF26u8",
+    "image": "https://img.youtube.com/vi/CfYx8FF26u8/hqdefault.jpg"
+  },
+  {
+    "title": "Build a Voice-Enabled Telegram Bot with the Gemini Interactions API",
+    "link": "https://www.youtube.com/watch?v=J716eJOAnqE",
+    "image": "https://img.youtube.com/vi/J716eJOAnqE/hqdefault.jpg"
+  },
+  {
+    "title": "Give your robot a Voice with Gemini Live",
+    "link": "https://www.youtube.com/watch?v=jkdvMEvG8T8",
+    "image": "https://img.youtube.com/vi/jkdvMEvG8T8/hqdefault.jpg"
+  },
+  {
+    "title": "3 updates to know about Google AI Studio",
+    "link": "https://www.youtube.com/shorts/bBgfdmooqj0",
+    "image": "https://img.youtube.com/vi/bBgfdmooqj0/hqdefault.jpg"
+  },
+  {
+    "title": "Building Voice Agents with Gemini 3",
+    "link": "https://www.youtube.com/watch?v=XV5bhkDpL7U",
+    "image": "https://img.youtube.com/vi/XV5bhkDpL7U/hqdefault.jpg"
+  },
+  {
+    "title": "3 things you should know about Gemini 3.1 Pro (as a dev)",
+    "link": "https://www.youtube.com/shorts/uWfHBVdi040",
+    "image": "https://img.youtube.com/vi/uWfHBVdi040/hqdefault.jpg"
+  },
+  {
     "title": "Nuxt.js documentary",
     "link": "https://youtu.be/uvG11I-ftfo?si=36awjqrpE72j27mQ",
     "github": "https://github.com/nuxt-modules/supabase",

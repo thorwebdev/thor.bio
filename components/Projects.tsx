@@ -39,7 +39,11 @@ export default function Projects(props: ProjectProps) {
               </div>
               {project.github && (
                 <a
-                  href={`https://github.com/${project.github}`}
+                  href={
+                    project.github.startsWith("http")
+                      ? project.github
+                      : `https://github.com/${project.github}`
+                  }
                   class="ml-2 text-gray-500 hover:text-gray-700"
                 >
                   <span class="sr-only">GitHub</span>
